@@ -24,17 +24,23 @@ Instead of isolated scripts, I design production-ready data architectures. This 
 
 ---
 
-## 🔬 Applied Research
+## 🧠 Applied Data Science
 
-- **Lingua Forces** — hybrid RoBERTa + DQN architecture for adaptive English learning (CEFR scoring + dynamic difficulty). Short paper accepted at ICI2ST 2025.
-- **Scientific Paper Recommendation Engine** — NLP + graph theory (Leiden, PageRank, Closeness Centrality) over 20,000+ papers.
-- **ATM Cash Demand Forecasting** — LightGBM demand forecasting combined with linear programming for cost optimization.
+- **[Scientific Paper Recommendation Engine](https://github.com/EduardoPuglisevich/research-nodes)** — NLP + graph theory (Leiden community detection, PageRank, Closeness Centrality) over 20,000+ papers, with an interactive Flask/D3.js recommender app.
+- **[ATM Cash Demand Forecasting & Optimization](https://github.com/EduardoPuglisevich/DataFest-2024)** — skforecast/LightGBM multi-series demand forecasting feeding a Google OR-Tools constraint-programming replenishment scheduler. DataFest 2024 (BCP × Universidad ESAN).
+- **[Depression Detection in Reddit Posts](https://github.com/EduardoPuglisevich/depression-prediction-nlp)** — Fine-tuned DistilBERT (Optuna hyperparameter search) benchmarked against a TF-IDF + Logistic Regression baseline, with SHAP interpretability. Team project — my contribution was the full modeling pipeline.
+
+---
+
+## 📄 Publications
+
+- **Lingua Forces: An Architectural Blueprint for an Adaptive English Tutor using NLP and Deep RL** — hybrid architecture integrating a multi-task RoBERTa encoder for automated CEFR essay scoring with a DQN + Elo-rating agent for dynamic difficulty adaptation. Short paper, ICI2ST 2025 — [IEEE Xplore](https://ieeexplore.ieee.org/document/11396750).
 
 ---
 
 ## 🛠️ Stack
 
-`Python` `SQL` `dbt-core` `Polars` `PostgreSQL` `BigQuery` `GCP` `Azure` `GitHub Actions` `PyTorch` `Scikit-Learn`
+`Python` `SQL` `dbt-core` `Polars` `PostgreSQL` `BigQuery` `GCP` `Azure` `GitHub Actions` `PyTorch` `TensorFlow` `Hugging Face Transformers` `scikit-learn`
 
 ---
 
@@ -43,4 +49,3 @@ Instead of isolated scripts, I design production-ready data architectures. This 
 ![](https://github-readme-stats.vercel.app/api?username=EduardoPuglisevich&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
 ![](https://github-readme-streak-stats.herokuapp.com/?user=EduardoPuglisevich&theme=dark&hide_border=false)<br/>
 ![](https://github-readme-stats.vercel.app/api/top-langs/?username=EduardoPuglisevich&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
-
