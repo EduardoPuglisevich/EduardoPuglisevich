@@ -43,9 +43,8 @@ Instead of isolated scripts, I design production-ready data architectures. This 
 `Python` `SQL` `dbt-core` `Polars` `PostgreSQL` `BigQuery` `GCP` `Azure` `GitHub Actions` `PyTorch` `TensorFlow` `Hugging Face Transformers` `scikit-learn`
 
 ---
-
 ## 📊 GitHub Activity
 
-![](https://github-readme-stats.vercel.app/api?username=EduardoPuglisevich&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://github-readme-streak-stats.herokuapp.com/?user=EduardoPuglisevich&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=EduardoPuglisevich&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+![](https://github-stats-extended.vercel.app/api?username=EduardoPuglisevich&theme=dark)<br/>
+![](https://streak-stats.demolab.com/?user=EduardoPuglisevich&theme=dark)<br/>
+![](https://github-stats-extended.vercel.app/api/top-langs/?username=EduardoPuglisevich&theme=dark&layout=compact)
